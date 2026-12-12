@@ -2,7 +2,7 @@
 
 Production runs on Vercel at https://shapemania.vickand.com. The page markup, styles and interactions are based on the provided Shape Mania landing and site package.
 
-Run `npm run build` with Node.js 24 to create `dist/`. The builder renders standalone documents for support, FAQs, privacy, terms and account deletion from the same source used by the home-page navigation. Vercel serves the static output and the `/api/requests` handler.
+Use Node.js 24 and run `npm ci`, then `npm run build` to create `dist/`. The builder renders English, Ukrainian and Russian landing, FAQ, support and account deletion pages. Privacy and terms are in English. Vercel serves the static output and the `/api/requests` handler.
 
 Set the project’s server-only `RESEND_API_KEY` to a sending key for the verified `vickand.com` domain. Both forms send to `support@vickand.com`, with the visitor's address as Reply-To. A successful response means the mail provider accepted the request. The visitor can also contact this mailbox directly.
 

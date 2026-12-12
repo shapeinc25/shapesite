@@ -2,6 +2,13 @@
   "name": "shapemania-site",
   "private": true,
   "type": "module",
-  "engines": { "node": "24.x" },
-  "scripts": { "build": "node build.mjs" }
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "parse5": "8.1.1"
+  }
 }
