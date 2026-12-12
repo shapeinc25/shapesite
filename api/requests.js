@@ -43,6 +43,7 @@ export async function POST(request) {
   const platform = form.get('platform');
   const deletion = kind === 'shape-account-deletion';
   if (!emailPattern.test(email) || email.length > 254) return reply(request, 400);
+  if (deletion && form.get('confirm') !== 'DELETE') return reply(request, 400);
   if (deletion ? !platforms.has(platform) || message.length > 600 || playerTag.length > 50 : !message || message.length > 2500) {
     return reply(request, 400);
   }

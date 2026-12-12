@@ -220,7 +220,7 @@
   <p>We keep active account and game records while needed to provide your account and progress. We keep support and deletion requests for the time needed to resolve and document them. We limit retention of transaction, security and dispute records to the period needed to meet applicable legal obligations, resolve disputes or prevent repeat claims. Device-only progress stays on the device until you clear it or uninstall. Providers may have separate retention periods for their own services.</p>
   <p>Our providers may process information in the United States or other countries. When data protection law requires safeguards for international transfers, we use applicable safeguards such as adequacy decisions or standard contractual clauses. Contact us for information about safeguards that apply to your data.</p>
   <h2>6. Your choices and rights</h2>
-  <p>Depending on your location, you may ask to access, correct, obtain a copy of, restrict or delete your data, object to processing, withdraw consent or opt out of targeted advertising or certain disclosures. Contact us through <a href="/support">support</a> or use the <a href="/delete-account">account deletion form</a>. We may verify your request before acting. We respond within the applicable legal deadline and aim to reply within 30 days. You can also complain to your local data protection authority. We will not discriminate against you for exercising your rights.</p>
+  <p>Depending on your location, you may ask to access, correct, obtain a copy of, restrict or delete your data, object to processing, withdraw consent or opt out of targeted advertising or certain disclosures. You can request deletion of your Shape Mania account and associated data directly on this website, even if you have uninstalled the game. Open the <a href="/delete-account">account deletion page</a> and type <b>DELETE</b> to confirm your request. We verify account ownership before erasure. For other privacy requests, <a href="/support">contact support</a>. We respond within the applicable legal deadline and aim to reply within 30 days. You can also complain to your local data protection authority. We will not discriminate against you for exercising your rights.</p>
   <h2>7. Children</h2>
   <p>We do not knowingly collect personal information from children in circumstances that require parental consent without obtaining it. If you believe a child has provided such information, contact us so we can review and, where required, delete it.</p>
   <h2>8. Changes</h2>
@@ -248,7 +248,7 @@
   <h2>6. Changes and availability</h2>
   <p>We may issue updates to keep the game working, maintain fair play, fix errors or comply with the law. Online features may be interrupted or depend on platform services. If we materially change an ongoing paid service, we will provide any notice or remedy required by applicable law. These terms do not exclude warranties or liability that cannot lawfully be limited or take away your mandatory consumer protections.</p>
   <h2>7. Leaving the game</h2>
-  <p>Stop playing at any time. To request deletion of your Shape Mania account and associated data, use the <a href="/delete-account">account deletion form</a>. You can separately cancel any store subscription without deleting your game account. Read the <a href="/privacy">Privacy Policy</a> for information about data we may need to retain.</p>
+  <p>Stop playing at any time. You can request deletion of your Shape Mania account and associated data directly on this website. Open <a href="/delete-account">Delete your Shape Mania account</a> and type <b>DELETE</b> to confirm the request. We verify ownership before erasing the account. You can separately cancel any store subscription without deleting your game account. Read the <a href="/privacy">Privacy Policy</a> for information about data we may need to retain.</p>
 </article>
 
 <article id="p-delete-account" hidden>
@@ -264,6 +264,7 @@
       <label><span data-i18n="delete_tag">Player tag, if known</span><input name="player-tag" type="text" maxlength="50"></label>
       <label><span data-i18n="delete_platform">Where did you play?</span><select name="platform" required><option value="" data-i18n="delete_select">Choose a platform</option><option value="ios">iPhone / iPad</option><option value="android">Android</option><option value="both" data-i18n="delete_both">Both</option></select></label>
       <label><span data-i18n="delete_note">Details, optional</span><textarea name="message" rows="3" maxlength="600"></textarea></label>
+      <label><span data-i18n="delete_confirm">Type DELETE to confirm your request</span><input name="confirm" type="text" pattern="DELETE" maxlength="6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" required></label>
       <button class="cta" type="submit" data-i18n="delete_send">Request deletion</button>
       <div class="request-feedback" aria-live="polite">
         <p data-result="sent" hidden data-i18n="delete_sent">Your deletion request was received. We’ll email you about verification and next steps.</p>
