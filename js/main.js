@@ -158,7 +158,7 @@
     els.forEach(function(e){e.innerHTML=g(l,e.getAttribute('data-i18n'))});
     alts.forEach(function(e){e.setAttribute('alt',g(l,e.getAttribute('data-i18n-alt')))});
     arias.forEach(function(e){e.setAttribute('aria-label',g(l,e.getAttribute('data-i18n-aria')))});
-    if(!document.body.dataset.document)document.title=g(l,'title');
+    if(!document.body.dataset.document&&!document.body.classList.contains('is-page'))document.title=g(l,'title');
     if(!document.body.dataset.document){
       [mD,mOD].forEach(function(m){m.setAttribute('content',g(l,'desc'))});
       mOT.setAttribute('content',g(l,'title'));

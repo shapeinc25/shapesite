@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -21,7 +22,11 @@ const messages = {
 const articlePattern = /<article id="p-([a-z-]+)"[^>]*>.*?<\/article>/gs;
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 
-const source = await readFile(join(root, 'index.html'), 'utf8');
+let source = await readFile(join(root, 'index.html'), 'utf8');
+for (const file of ['css/styles.css', 'js/main.js', 'js/requests.js']) {
+  const digest = createHash('sha256').update(await readFile(join(root, file))).digest('hex').slice(0, 12);
+  source = source.replace('/' + file + '"', '/' + file + '?v=' + digest + '"');
+}
 const parts = new Map(Array.from(source.matchAll(articlePattern), (match) => [match[1], match[0]]));
 const shell = source
   .replace(articlePattern, '')
