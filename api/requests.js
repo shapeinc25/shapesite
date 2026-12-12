@@ -50,10 +50,24 @@ export async function POST(request) {
 
   const key = process.env.RESEND_API_KEY;
   if (!key) return reply(request, 503);
+  let verified;
+  if (deletion && form.get('account-proof')) {
+    try {
+      const result = await fetch('https://europe-west1-shapemania05.cloudfunctions.net/deletionProof', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({proof: form.get('account-proof')}), signal: AbortSignal.timeout(6000)
+      });
+      if (!result.ok) return reply(request, result.status === 403 ? 403 : 503);
+      verified = await result.json();
+      if (!/^[A-Za-z0-9]{20,40}$/.test(verified.owner) || !/^[a-f0-9]{32}$/.test(verified.nonce))
+        return reply(request, 503);
+    } catch { return reply(request, 503); }
+  }
   const lines = [
     subjects[kind],
     'Reply email: ' + email,
-    ...(deletion ? ['Platform: ' + platform, 'Player tag: ' + (playerTag || 'not supplied'), '',
+    ...(verified ? ['Current game session verified for Unity ID: ' + verified.owner,
+      'The reply address is for contact only.'] : deletion ? ['Platform: ' + platform, 'Player tag: ' + (playerTag || 'not supplied'), '',
       'Verify ownership before making any change. This request is not proof of ownership.'] : []),
     '',
     message || 'No details supplied.'
@@ -73,7 +87,7 @@ export async function POST(request) {
       headers: {
         Authorization: 'Bearer ' + key,
         'Content-Type': 'application/json',
-        'Idempotency-Key': 'shape-mania/' + (uuidPattern.test(id) ? id + '/' : '') + fingerprint
+        'Idempotency-Key': verified ? 'shape-mania/deletion/' + verified.nonce : 'shape-mania/' + (uuidPattern.test(id) ? id + '/' : '') + fingerprint
       },
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(10000)

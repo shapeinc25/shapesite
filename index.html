@@ -257,6 +257,8 @@
     <p data-i18n="delete_details">Give us a reply address and, if you know it, the player tag shown in Profile (for example, Player#1234). We’ll contact you to verify ownership before we delete anything. Never send passwords or verification codes.</p>
     <form class="request-form" name="shape-account-deletion" method="post" action="/api/requests">
       <input type="hidden" name="form-name" value="shape-account-deletion">
+      <input type="hidden" name="account-proof" value="">
+      <p data-game-handoff hidden data-i18n="delete_game_handoff">You opened this page from the game. Confirm below to request deletion of that account.</p>
       <p hidden><label>Leave this blank <input name="trap" tabindex="-1" autocomplete="off"></label></p>
       <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
       <label><span data-i18n="delete_tag">Player tag, if known</span><input name="player-tag" type="text" maxlength="50"></label>
@@ -274,6 +276,7 @@
   <section class="card">
     <h2 data-i18n="delete_scope_title">What happens after verification</h2>
     <p data-i18n="delete_scope">We remove account-linked profile, cloud progress, social and leaderboard data, and inventory records under our control, subject to necessary legal, security and transaction retention. Deleted progress cannot be restored. An active Apple or Google Play subscription must be canceled separately. For progress stored only on a device, clear the app’s data or uninstall it.</p>
+    <div class="links"><a href="https://apps.apple.com/account/subscriptions" rel="noopener" data-i18n="su10">Apple subscriptions</a><a href="https://play.google.com/store/account/subscriptions" rel="noopener" data-i18n="su11">Google Play subscriptions</a></div>
     <div class="links"><a href="/privacy" data-i18n="su31">Privacy Policy</a><a href="/support" data-i18n="support">Support</a></div>
   </section>
 </article>
