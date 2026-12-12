@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+.DS_Store
+.netlify/
+.vercel/
+.env*
+node_modules/

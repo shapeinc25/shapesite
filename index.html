@@ -1,180 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="About VICKAND and Shape Mania: gameplay highlights, studio story, and contact."
-    />
-    <title>About Us — VICKAND</title>
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="About Us — VICKAND" />
-    <meta
-      property="og:description"
-      content="Meet VICKAND, discover Shape Mania features, and contact the team."
-    />
-    <meta property="og:url" content="/" />
-    <meta property="og:image" content="/assests/vickand%20logo%20no%20bg.svg" />
-    <meta property="og:site_name" content="VICKAND" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="About Us — VICKAND" />
-    <meta
-      name="twitter:description"
-      content="Studio story, gameplay highlights, and direct contact details."
-    />
-    <meta name="twitter:image" content="/assests/vickand%20logo%20no%20bg.svg" />
-    <meta name="theme-color" content="#f6f5f1" />
-    <link rel="icon" type="image/svg+xml" href="assests/vickand%20logo%20favicon.svg" />
-    <link rel="apple-touch-icon" href="assests/vickand%20logo%20favicon.svg" />
-    <link rel="manifest" href="site.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body class="page-about">
-    <a class="skip-link" href="#main">Skip to main content</a>
-    <div class="ambient-shapes" aria-hidden="true">
-      <span class="ambient-shapes__flake ambient-shapes__flake--1"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--2"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--3"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--4"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--5"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--6"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--7"></span>
-      <span class="ambient-shapes__flake ambient-shapes__flake--8"></span>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape Mania: Free the Shapes in a Fast Arcade Puzzle</title>
+<meta name="description" id="mDesc" content="Sort falling shapes, climb the map, earn keys to free the mascots, and challenge rivals in online 1v1 duels. Free on iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:title" id="mOgTitle" content="Shape Mania: Free the Shapes in a Fast Arcade Puzzle">
+<meta property="og:description" id="mOgDesc" content="Sort falling shapes, climb the map, earn keys to free the mascots, and challenge rivals in online 1v1 duels. Free on iPhone and Android.">
+<meta property="og:image" content="https://shapemania.vickand.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shape Mania: sort the shapes and rescue mascots. New: play online.">
+<meta property="og:url" content="https://shapemania.vickand.com/">
+<meta property="og:site_name" content="Shape Mania">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shapemania.vickand.com/og-image.jpg">
+<meta name="theme-color" content="#070F33">
+<link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://shapemania.vickand.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+
+
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+
+<header class="hdr" id="hdr"><div class="hdr-in">
+  <div class="hdr-l">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drop"><span></span><span></span><span></span></button>
+    <nav class="nav-left" aria-label="Main" data-i18n-aria="nav_aria"><a class="lnk" href="#about" data-i18n="nav_about">About</a><a class="lnk" href="#challenge" data-i18n="nav_challenge">Challenge</a><a class="lnk" href="#online" data-i18n="nav_online">Online Duel</a><a class="lnk" href="#collection" data-i18n="nav_collections">Collections</a></nav>
+  </div>
+  <a class="logo" href="#top" aria-label="Shape Mania, home"><img src="/assets/brand/logo.webp" alt="Shape Mania" width="79" height="68"></a>
+  <div class="hdr-r">
+    <a class="lnk" href="#/faqs" data-i18n="faqs">FAQs</a>
+    <a class="lnk" href="#/support" data-i18n="support">Support</a>
+    <a class="lnk" href="/support#contact" data-i18n="contact">Contact</a>
+    <div class="lang">
+      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Language: English"><span class="flag" id="langFlag"><svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#012169"/><path d="M0 0L60 60M60 0L0 60" stroke="#fff" stroke-width="10"/><path d="M0 0L60 60M60 0L0 60" stroke="#C8102E" stroke-width="4"/><path d="M30 0V60M0 30H60" stroke="#fff" stroke-width="18"/><path d="M30 0V60M0 30H60" stroke="#C8102E" stroke-width="10"/></svg></span><span id="langCur">EN</span></button>
+      <ul class="lang-menu" id="langMenu" hidden>
+        <li><button type="button" lang="en" data-lang="en" aria-current="true"><span class="flag"><svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#012169"/><path d="M0 0L60 60M60 0L0 60" stroke="#fff" stroke-width="10"/><path d="M0 0L60 60M60 0L0 60" stroke="#C8102E" stroke-width="4"/><path d="M30 0V60M0 30H60" stroke="#fff" stroke-width="18"/><path d="M30 0V60M0 30H60" stroke="#C8102E" stroke-width="10"/></svg></span><span class="ln">English</span></button></li>
+        <li><button type="button" lang="uk" data-lang="uk"><span class="flag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="12" fill="#0057B7"/><rect y="12" width="24" height="12" fill="#FFD700"/></svg></span><span class="ln">Українська</span></button></li>
+        <li><button type="button" lang="ru" data-lang="ru"><span class="flag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="8" fill="#fff"/><rect y="8" width="24" height="8" fill="#0039A6"/><rect y="16" width="24" height="8" fill="#D52B1E"/></svg></span><span class="ln">Русский</span></button></li>
+      </ul>
     </div>
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="brand" aria-label="VICKAND">
-          <img
-            src="assests/vickand%20logo%20no%20bg.svg"
-            alt="VICKAND logo"
-            width="54"
-            height="54"
-            decoding="async"
-          />
-        </div>
-        <button
-          type="button"
-          class="nav-toggle"
-          aria-expanded="false"
-          aria-controls="site-menu"
-          aria-label="Open menu"
-        >
-          <span class="nav-toggle-icon" aria-hidden="true"></span>
-        </button>
-        <nav class="site-nav" id="site-menu" aria-label="Main navigation">
-          <ul>
-            <li><a href="index.html" aria-current="page">About Us</a></li>
-            <li><a href="game.html">Games</a></li>
-            <li class="nav-cta-wrap">
-              <a
-                class="nav-cta"
-                href="https://play.google.com/store/apps/details?id=com.vickand.shapemania"
-                >Google Play</a
-              >
-            </li>
-          </ul>
-        </nav>
+  </div>
+</div>
+<div class="drop" id="drop"><ul>
+  <li><a href="#about" data-i18n="nav_about">About</a></li>
+  <li><a href="#challenge" data-i18n="nav_challenge">Challenge</a></li>
+  <li><a href="#online" data-i18n="nav_online">Online Duel</a></li>
+  <li><a href="#collection" data-i18n="nav_collections">Collections</a></li>
+  <li><a href="#/faqs" data-i18n="faqs">FAQs</a></li>
+  <li><a href="#/support" data-i18n="support">Support</a></li>
+  <li><a href="/support#contact" data-i18n="contact">Contact</a></li>
+</ul></div></header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="shapes-bg" aria-hidden="true"><img class="sx mk" src="/assets/shapes/star-10-royal.svg" alt="" width="56" height="56" aria-hidden="true" style="--x:6%;--y:15%;--s:56px;--r:-14deg;--d:0s;--t:7.5s"><img class="sx" src="/assets/shapes/triangle-sky.svg" alt="" width="40" height="40" aria-hidden="true" style="--x:25%;--y:13%;--s:40px;--r:12deg;--d:-2s;--t:6.5s"><img class="sx" src="/assets/shapes/circle-yellow.svg" alt="" width="32" height="32" aria-hidden="true" style="--x:40%;--y:16%;--s:32px;--r:0deg;--d:-4s;--t:8s"><img class="sx" src="/assets/shapes/heart-teal.svg" alt="" width="46" height="46" aria-hidden="true" style="--x:51%;--y:22%;--s:46px;--r:18deg;--d:-1s;--t:7s"><img class="sx mk" src="/assets/shapes/flower-violet.svg" alt="" width="60" height="60" aria-hidden="true" style="--x:93%;--y:16%;--s:60px;--r:10deg;--d:-3s;--t:8.5s"><img class="sx" src="/assets/shapes/donut-royal.svg" alt="" width="40" height="40" aria-hidden="true" style="--x:91%;--y:44%;--s:40px;--r:-10deg;--d:-5s;--t:6s"><img class="sx" src="/assets/shapes/diamond-crimson.svg" alt="" width="42" height="42" aria-hidden="true" style="--x:2.5%;--y:46%;--s:42px;--r:20deg;--d:-2.5s;--t:7s"><img class="sx" src="/assets/shapes/clover-pink.svg" alt="" width="50" height="50" aria-hidden="true" style="--x:55.5%;--y:62%;--s:50px;--r:-16deg;--d:-6s;--t:9s"><img class="sx mk" src="/assets/shapes/square-orange.svg" alt="" width="48" height="48" aria-hidden="true" style="--x:5%;--y:80%;--s:48px;--r:14deg;--d:-1.5s;--t:7.5s"><img class="sx mk" src="/assets/shapes/4-star-orange.svg" alt="" width="56" height="56" aria-hidden="true" style="--x:30%;--y:88%;--s:56px;--r:0deg;--d:-3.5s;--t:6.5s"><img class="sx" src="/assets/shapes/hexagon-purple.svg" alt="" width="44" height="44" aria-hidden="true" style="--x:52%;--y:87%;--s:44px;--r:-12deg;--d:-4.5s;--t:8s"><img class="sx mk" src="/assets/shapes/ghost-purple.svg" alt="" width="50" height="50" aria-hidden="true" style="--x:72%;--y:89%;--s:50px;--r:8deg;--d:-2s;--t:7s"><img class="sx mk" src="/assets/shapes/shape-8-magenta.svg" alt="" width="40" height="40" aria-hidden="true" style="--x:93%;--y:80%;--s:40px;--r:-8deg;--d:-5.5s;--t:9s"><img class="sx" src="/assets/shapes/quater-circle-magenta.svg" alt="" width="38" height="38" aria-hidden="true" style="--x:65%;--y:14%;--s:38px;--r:24deg;--d:-6.5s;--t:7s"></div>
+
+  <div class="wrap">
+    <div>
+      <h1 data-i18n="h1"><span class="nb">Sort fast.</span> <span class="nb">Free the shapes.</span></h1>
+      <p class="sub" data-i18n="hero_sub">Sort falling shapes, free the mascots, outplay rivals in live 1v1 duels and rack up rewards. Ready, set, sort!</p>
+      <div class="store-ctas" id="download">
+        <a class="store-badge" href="https://apps.apple.com/app/id6761739715" target="_blank" rel="noopener" aria-label="Download on the App Store"><img src="/assets/brand/badge-app-store.svg" alt="Download on the App Store" width="180" height="60"></a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.vickand.shapemania" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="/assets/brand/badge-google-play.svg" alt="Get it on Google Play" width="180" height="60"></a>
       </div>
-    </header>
+      <p class="micro" data-i18n="micro">A free arcade puzzle for iPhone and Android · Sign in or play as a guest</p>
+    </div>
+    <div class="hero-art"><div class="hero-duo"><div class="phone hp-back"><img src="/assets/screens/duel-attack.webp" alt="A live 1v1 duel with attack trays" data-i18n-alt="alt_duel" width="750" height="1624" decoding="async" loading="eager"></div><div class="phone hp-front"><img src="/assets/screens/home.webp" alt="Shape Mania home screen with the mascots and the Play buttons" data-i18n-alt="alt_home" width="520" height="1126" decoding="async" loading="eager"></div></div></div>
+  </div>
+</section>
 
-    <main id="main">
-      <section class="about-hero reveal-on-scroll">
-        <div class="container split">
-          <div class="split-body">
-            <h1>About Us</h1>
-            <p>
-              Shape Mania is a fast arcade puzzle where every round is short, clear, and skill-driven. You
-              sort shapes, grow your score, and come back stronger each run.
-            </p>
-            <a
-              class="store-download-link store-download-link--dark"
-              href="https://play.google.com/store/apps/details?id=com.vickand.shapemania"
-              aria-label="Get Shape Mania on Google Play"
-            >
-              <img
-                src="assests/Store%20download%20button%20dark.svg"
-                alt="Get Shape Mania on Google Play"
-                width="390"
-                height="130"
-                decoding="async"
-              />
-            </a>
-          </div>
-          <div class="split-visual about-hero__visual">
-            <div class="game-poster-placeholder" role="img" aria-label="Shape Mania game preview image">
-              <img src="assests/vickand%20logo%20no%20bg.svg" alt="" width="140" height="140" decoding="async" />
-              <p>Game art preview</p>
-            </div>
-          </div>
-        </div>
-      </section>
+<!-- STORY -->
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="head about-head">
+      <h2 data-i18n="ab_h">Sort. Rescue. Repeat.</h2>
+      <p class="sub" data-i18n="ab_p">Shapes fall, slots wait, and someone has to save the mascots. That someone is you.</p>
+    </div>
+    <div class="feat"><div class="feat-copy"><h3 data-i18n="m1h">Play Locally</h3><p class="sub" data-i18n="m1p">Shapes fall, you sort. Easy to start, hard to stop.</p><ol class="steps"><li data-i18n="m1a"><b>Roll the bowl.</b> 25 boosters are up for grabs.</li><li data-i18n="m1b"><b>Play every day.</b> A 7-day streak unlocks a free pin.</li><li data-i18n="m1c"><b>Pin a favorite.</b> Pick one of 7 helpers and it’s in your bowl every game.</li></ol></div><div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/boosters-bowl.webp" alt="Boosters rolling into the bowl before a level" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/pinned-booster.webp" alt="Pinned booster unlocked with a 7-day streak" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/level-easy.webp" alt="An Easy level with falling shapes and slots on both sides" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+    <div class="feat rev" id="challenge"><div class="feat-copy"><h3 data-i18n="m2h">Climb to the cage</h3><p class="sub" data-i18n="m2p">Four modes, one mountain: Easy, Normal, Hard, Insane. Collect stars on every level. Enough stars earn a key, and a key opens a cage.</p></div><div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/lootbox-opened.webp" alt="A lootbox opened with a key reward" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/map-complete-swap.webp" alt="Map complete with a swap of stars for a key to free Scotty" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/map.webp" alt="The map with numbered levels, stars and a caged shape on top" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+    <div class="feat"><div class="feat-copy"><h3 data-i18n="m3h">Rewards</h3><ul class="list"><li data-i18n="m3a"><b>Keys</b> set caged mascots free.</li><li data-i18n="m3b"><b>Diamonds</b> buy outfits, frames, backgrounds and booster pins.</li><li data-i18n="m3c"><b>XP</b> lifts you up the leaderboard.</li><li data-i18n="m3d"><b>Awards</b> cheer on streaks, maps and milestones.</li></ul></div><div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/lootbox-earned.webp" alt="Lootbox earned after completing a map, with possible rewards" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/achievement-unlocked.webp" alt="Achievement unlocked notification during a game" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/achievements.webp" alt="The achievements list with progress bars" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+  </div>
+</section>
+<section class="block" id="collection">
+  <div class="wrap">
+    <div class="feat rev"><div class="feat-copy"><h2 data-i18n="r_h">Collect them all</h2><ul class="list"><li data-i18n="r_l1"><b>30 mascots</b>, 30 cages. Earn keys from maps and lootboxes, or buy them with diamonds.</li><li data-i18n="r_l2"><b>Four stars of the show.</b> Each rules one mode, so free them as you climb.</li><li data-i18n="r_l3"><b>Pick a favorite.</b> Any freed mascot can be your avatar.</li></ul><div class="gang"><figure><img src="/assets/mascots/scotty.webp" alt="Scotty the blue square" width="160" height="160" loading="lazy" decoding="async" style="--d:0"><figcaption>Scotty<small data-i18n="easy">Easy</small></figcaption></figure><figure><img src="/assets/mascots/clover.webp" alt="Clover the green clover" width="160" height="160" loading="lazy" decoding="async" style="--d:1"><figcaption>Clover<small data-i18n="normal">Normal</small></figcaption></figure><figure><img src="/assets/mascots/knox.webp" alt="Knox the pink cloud in sunglasses" width="160" height="160" loading="lazy" decoding="async" style="--d:2"><figcaption>Knox<small data-i18n="hard">Hard</small></figcaption></figure><figure><img src="/assets/mascots/davin.webp" alt="Davin the purple cloud" width="160" height="160" loading="lazy" decoding="async" style="--d:3"><figcaption>Davin<small data-i18n="insane">Insane</small></figcaption></figure></div></div><div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/map-complete-swap.webp" alt="Swap stars for a key to free Scotty" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/mascot-details.webp" alt="Knox freed, with a button to use as avatar" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/collection.webp" alt="The mascot collection with freed and caged mascots" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+  </div>
+</section>
+<section class="block" id="style">
+  <div class="wrap">
+    <div class="feat rev"><div class="feat-copy"><h2 data-i18n="u_h">Make it yours</h2><ul class="list"><li data-i18n="u_l1"><b>Outfits.</b> Try a top hat, a party hat or a cozy beanie on your mascot before you buy.</li><li data-i18n="u_l2"><b>Frames.</b> Classic, Royal Gold, Blossom or Frosty around your avatar.</li><li data-i18n="u_l3"><b>Backgrounds.</b> Waterfall, Snowy Valley, Green Plateau and more.</li></ul></div><div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/store-outfit-preview.webp" alt="A top hat previewed on the mascot avatar" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/store-background-preview.webp" alt="A game background preview in the store" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/store-frame-preview.webp" alt="The Royal Gold avatar frame preview" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+  </div>
+</section>
+<section class="block duel" id="online">
+  <div class="wrap">
+    <header class="duel-head"><span class="duel-pill" data-i18n="du_k">New · Online 1v1</span><h2 data-i18n="du_h">Real time. Real rivals.</h2><p class="sub" data-i18n="du_p">Same board, same clock, one winner.</p></header>
+    <div class="feat duel-main"><div class="feat-copy"><ul class="list">
+      <li data-i18n="du_l1"><b>Duel a rival.</b> Get matched with a real player and sort side by side, live. No turns, no waiting.</li>
+      <li data-i18n="du_l2"><b>Or duel a friend.</b> Just share the link and they jump straight in.</li>
+      <li data-i18n="du_l3"><b>Win or lose, you earn.</b> Every duel pays XP, and a bonus reward may drop.</li></ul></div>
+    <div class="hero-art"><div class="trio"><div class="phone t-l"><img src="/assets/screens/duel-searching.webp" alt="Searching for a rival in a real-time duel" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-r"><img src="/assets/screens/duel-result.webp" alt="The duel result with a Winner banner" width="600" height="1299" decoding="async" loading="lazy"></div><div class="phone t-c"><img src="/assets/screens/duel-live.webp" alt="A live duel with attack trays for both players" width="600" height="1299" decoding="async" loading="lazy"></div></div></div></div>
+    <div class="atk">
+      <h3 data-i18n="du_ah">Sort fast. Fight dirty.</h3>
+      <p class="sub" data-i18n="du_ap">20 attacks in the game, 4 in your tray. Fire them at the right moment.</p>
+      <ul class="atk-grid"><li class="atk-card"><img src="/assets/attacks/attack-freeze.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><b>Freeze</b><span data-i18n="du_a1">Rival’s board freezes for 3 seconds.</span></li><li class="atk-card"><img src="/assets/attacks/attack-blur.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><b>Blur</b><span data-i18n="du_a2">Rival’s shapes vanish into fog.</span></li><li class="atk-card"><img src="/assets/attacks/attack-shake.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><b>Shake</b><span data-i18n="du_a3">Rival’s screen won’t sit still.</span></li><li class="atk-card"><img src="/assets/attacks/attack-tornado.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><b>Tornado</b><span data-i18n="du_a4">Rival’s shapes whirl out of control.</span></li><li class="atk-card"><img src="/assets/attacks/attack-splash.webp" alt="" width="72" height="72" loading="lazy" decoding="async"><b>Splash</b><span data-i18n="du_a5">Paint splats cover their board.</span></li><li class="atk-card more"><span class="more-n" aria-hidden="true">+15</span><b data-i18n="du_a6n">More to find</b><span data-i18n="du_a6">These are just a taste. Play to discover the rest.</span></li></ul>
+      <p class="atk-note" data-i18n="du_an">Your rival is dealt 4 too. Their tray is in plain sight, so keep an eye on it.</p>
+    </div>
+    <div class="duel-cta" id="final"><h2 data-i18n="fin_h">The shapes are waiting.</h2><div class="store-ctas">
+      <a class="store-badge" href="https://apps.apple.com/app/id6761739715" target="_blank" rel="noopener" aria-label="Download on the App Store"><img src="/assets/brand/badge-app-store.svg" alt="Download on the App Store" width="180" height="60"></a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.vickand.shapemania" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="/assets/brand/badge-google-play.svg" alt="Get it on Google Play" width="180" height="60"></a>
+    </div></div>
 
-      <section class="section reveal-on-scroll" aria-labelledby="features">
-        <div class="container">
-          <h2 id="features" class="section-title">Main game features</h2>
-          <div class="card-grid">
-            <article class="card">
-              <h3>Clean gameplay loop</h3>
-              <p>Simple rules, increasing pace, and satisfying runs with a clear score target.</p>
-            </article>
-            <article class="card">
-              <h3>Skill progression</h3>
-              <p>Each attempt improves reaction speed, focus, and decision-making under pressure.</p>
-            </article>
-            <article class="card">
-              <h3>Quick sessions</h3>
-              <p>Designed for short mobile sessions with replay value and steady personal growth.</p>
-            </article>
-          </div>
-        </div>
-      </section>
+  </div>
+</section>
 
-      <section class="section reveal-on-scroll" aria-labelledby="vickand-title">
-        <div class="container">
-          <div class="vickand-block">
-            <div class="vickand-block__logo-wrap">
-              <img
-                src="assests/vickand%20logo%20no%20bg.svg"
-                alt="VICKAND symbol"
-                width="120"
-                height="120"
-                decoding="async"
-              />
-            </div>
-            <div>
-              <h2 id="vickand-title" class="section-title">VICKAND</h2>
-              <p>
-                We build mobile games with bright visual identity, easy onboarding, and long-term replay
-                value. Our goal is to keep every tap meaningful and every round fair.
-              </p>
-              <a class="btn btn-primary" href="mailto:shapeinc25@gmail.com?subject=Contact%20from%20website"
-                >Contact Us</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand"><span>All rights reserved. VICKAND 2026.</span></div>
-        <div class="footer-links">
-          <a href="https://shapes-privacy.netlify.app/">Policy</a>
-          <a href="https://shapes-privacy.netlify.app/">Terms</a>
-        </div>
+</main>
+<main id="page" class="page" tabindex="-1" hidden><div class="wrap"><div class="doc">
+<a class="back" href="#top" data-i18n="back">&larr; Back to Main</a>
+
+<article id="p-faqs" hidden>
+  <h1 data-i18n="fq_h">FAQs</h1>
+  <p class="lead" data-i18n="fq_lead">Quick answers about playing, rewards and online duels.</p>
+  <div class="faq"><details><summary data-i18n="fq1q">Is Shape Mania free?</summary><div class="ans" data-i18n="fq1a"><p>Yes. The game is free to play. It contains optional rewarded ads and in-app purchases, and you never have to watch an ad or buy anything to play.</p></div></details><details><summary data-i18n="fq2q">Which devices does it run on?</summary><div class="ans" data-i18n="fq2a"><p>Shape Mania is available for iPhone on the App Store and for Android on Google Play.</p></div></details><details><summary data-i18n="fq3q">Do I need an account?</summary><div class="ans" data-i18n="fq3a"><p>No, you can play as a guest. Sign in to keep your progress safe, climb the leaderboard and play online duels.</p></div></details><details><summary data-i18n="fq4q">How do keys work?</summary><div class="ans" data-i18n="fq4a"><p>Earn keys from maps and lootboxes, or buy them with diamonds. Spend a key to open a cage and free a mascot, who then joins your collection.</p></div></details><details><summary data-i18n="fq5q">What are stars and diamonds for?</summary><div class="ans" data-i18n="fq5a"><p>You earn up to 3 stars on every level, and enough stars on a map open its reward lootbox.</p><p>Diamonds are what you spend in the Store: outfits, avatar frames, game backgrounds, pins and extra keys. Earn them from lootboxes or by watching an optional ad.</p></div></details><details><summary data-i18n="fq6q">What are boosters?</summary><div class="ans" data-i18n="fq6a"><p>Boosters are one-tap helpers. Before each game a bowl rolls out boosters (there are 25 to find), and you tap one during a level to use it. These four have an in-game guide:</p><ul><li><b>×2 Points.</b> Every shape you sort scores double for 10 seconds.</li><li><b>Shuffle.</b> Mixes the slots so the shapes on the board line up with matching slots.</li><li><b>Red light.</b> Stops the falling shapes for 5 seconds so you can plan.</li><li><b>Magnet.</b> Pulls the next shape straight into its matching slot.</li></ul><p>More boosters are waiting in the bowl. Play to discover them all.</p></div></details><details><summary data-i18n="fq7q">What is a pinned booster?</summary><div class="ans" data-i18n="fq7a"><p>Pin one favorite and it rolls into your bowl before every game. You can pin one of 7: ×2 Points, Freeze, Slow Down, Diamond, Red light, Magnet or Extra Life. The pin is free with a 7-day streak, or you can buy one with diamonds.</p></div></details><details><summary data-i18n="fq8q">Can I remove ads?</summary><div class="ans" data-i18n="fq8a"><p>Yes. An Ad-free plan removes ads from the game. Optional ads that give you a bonus, such as free diamonds, are always your choice.</p></div></details><details><summary data-i18n="fq9q">How do online duels work?</summary><div class="ans" data-i18n="fq9a"><p>You and a rival play the same board at the same time. You are dealt 4 attacks from a set of 20. Fire them at the right moment. The first to out-sort the other wins, and every duel earns you XP.</p></div></details><details><summary data-i18n="fq10q">Can I challenge someone I know?</summary><div class="ans" data-i18n="fq10a"><p>Yes. Share a duel link and your friend can join straight from it.</p></div></details><details><summary data-i18n="fq11q">I got a new phone. Will I keep my progress?</summary><div class="ans" data-i18n="fq11a"><p>If you were signed in, sign in again on the new device and your progress comes with you. Progress saved only on a device cannot be recovered if the device is lost.</p></div></details><details><summary data-i18n="fq12q">How do I delete my account or get a copy of my data?</summary><div class="ans" data-i18n="fq12a"><p>Use the <a href="/delete-account">account deletion form</a> to request removal. For access, correction or a copy of your data, <a href="/support#contact">contact support</a>. Include your player tag if you know it.</p></div></details><details><summary data-i18n="fq13q">Does deleting the game cancel my subscription?</summary><div class="ans" data-i18n="fq13a"><p>No. Subscriptions renew until you cancel them in your Apple or Google account, so cancel first. Deleting the game or your Shape Mania account does not stop renewals.</p></div></details><details><summary data-i18n="fq14q">Something is broken or I was charged by mistake.</summary><div class="ans" data-i18n="fq14a"><p>Open the Support page. It explains how to restore purchases, request a refund and contact us.</p></div></details></div>
+  <p data-i18n="fq_stuck" style="margin-top:28px;color:var(--ice-100);font-weight:500">Still stuck? Visit <a href="#/support">Support</a> or <a href="/support#contact">contact us</a>.</p>
+</article>
+
+<article id="p-support" hidden>
+  <h1 data-i18n="su1">Support &amp; purchase restoration</h1>
+  <p class="lead" data-i18n="su2">A little help along the way. Questions about progress, purchases or a duel that won't start? Start here.</p>
+  <section class="card"><h2 data-i18n="su3">Restore a purchase</h2>
+    <ol>
+      <li data-i18n="su4">Use the same Apple or Google account that made the purchase.</li>
+      <li data-i18n="su5">Open Settings in the game and choose <b>Restore purchases</b>.</li>
+      <li data-i18n="su6">Wait for the store to verify. If you see a connection error, try again in a minute.</li>
+    </ol>
+    <p style="margin-top:14px" data-i18n="su7">Ad-free purchases can be restored. Consumable items such as diamond packs cannot be restored. Progress saved only on your device is not a cloud backup, so sign in to keep it safe.</p>
+  </section>
+  <section class="card"><h2 data-i18n="su8">Manage or cancel a subscription</h2>
+    <p data-i18n="su9">Subscriptions renew automatically until you cancel them in your store account. Deleting the game or your Shape Mania account does not cancel a subscription.</p>
+    <div class="links"><a href="https://support.apple.com/118428" target="_blank" rel="noopener" data-i18n="su10">Apple subscriptions</a><a href="https://support.google.com/googleplay/answer/7018481" target="_blank" rel="noopener" data-i18n="su11">Google Play subscriptions</a></div>
+  </section>
+  <section class="card" id="contact"><h2 data-i18n="su12">Something is not working?</h2>
+    <p data-i18n="su13">Tell us your platform, app version and what happened. For purchases add the store order reference if available. For progress questions include your player tag from Profile.</p>
+    <p style="margin-top:12px" data-i18n="su14"><b>Never send passwords or full payment details.</b></p>
+    <form class="request-form" name="shape-support" method="post" action="/api/requests">
+      <input type="hidden" name="form-name" value="shape-support">
+      <p hidden><label>Leave this blank <input name="trap" tabindex="-1" autocomplete="off"></label></p>
+      <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label><span data-i18n="form_message">How can we help?</span><textarea name="message" rows="5" maxlength="2500" required></textarea></label>
+      <button class="cta" type="submit" data-i18n="form_send">Send to support</button>
+      <div class="request-feedback" aria-live="polite">
+        <p data-result="sent" hidden data-i18n="form_sent">Your request was received. We’ll reply by email.</p>
+        <p data-result="error" hidden data-i18n="form_error">Your request could not be sent. Please try again or email support@vickand.com.</p>
       </div>
-    </footer>
+    </form>
+    <p class="request-fallback"><a href="mailto:support@vickand.com?subject=Shape%20Mania%20support">support@vickand.com</a></p>
+  </section>
+  <section class="card"><h2 data-i18n="su16">Online duel won't start?</h2>
+    <p data-i18n="su17">Check your connection and update to the latest version. Duels need both players online, so if searching takes long, try again in a few minutes. If an invite link does not open the game, copy it into your browser and choose the store you installed from.</p>
+  </section>
+  <section class="card"><h2 data-i18n="su18">Need a refund?</h2>
+    <p data-i18n="su19">Refunds follow store rules and consumer law. Request one directly from the store that charged you.</p>
+    <div class="links"><a href="https://support.apple.com/118223" target="_blank" rel="noopener" data-i18n="su20">Apple refunds</a><a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener" data-i18n="su21">Google Play refunds</a></div>
+  </section>
+  <section class="card"><h2 data-i18n="su22">Account &amp; data requests</h2>
+    <p data-i18n="su23">Ask to see, correct, export or delete the data connected to your Shape Mania account.</p>
+    <ol>
+      <li data-i18n="su24">Include your player tag from Profile if you know it.</li>
+      <li data-i18n="su25">Use the support form for access, correction or a copy of your data. Use the account deletion form to request deletion.</li>
+      <li data-i18n="su26">We may ask you to confirm your identity. We reply within 30 days.</li>
+    </ol>
+    <a class="cta" href="/delete-account" data-i18n="delete_send">Request deletion</a>
+  </section>
+  <section class="card"><h2 data-i18n="su28">What deletion covers</h2>
+    <p data-i18n="su29">Deleting your account removes your profile, progress, collection and leaderboard entries. We may retain necessary transaction, dispute and fraud-prevention records where permitted or required by law. Deleting the game or your account does not cancel a subscription; cancel it in your store account first.</p>
+  </section>
+  <section class="card"><h2 data-i18n="su30">Privacy &amp; terms</h2>
+    <div class="links"><a href="#/privacy" data-i18n="su31">Privacy Policy</a><a href="#/terms" data-i18n="su32">Terms of Use</a></div>
+  </section>
+</article>
 
-    <script src="js/main.js" defer></script>
-  </body>
+<article id="p-privacy" hidden lang="en">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: December 12, 2026</p>
+  <p class="lead">This policy explains how we handle personal data in Shape Mania for iOS and Android and on the Shape Mania website. Features may differ by version and platform.</p>
+  <h2>1. Who is responsible</h2>
+  <p>Viktoriia Plashevska, trading as VICKAND, is responsible for the personal data described here. Contact <a href="mailto:support@vickand.com">support@vickand.com</a> or use the <a href="/support">Shape Mania support page</a>.</p>
+  <h2>2. Data we use and why</h2>
+  <ul>
+    <li><b>Guest play and linked accounts.</b> We use an internal player ID, player tag and profile settings to distinguish players and operate the game. If you link Apple or Google Play Games, we use the provider’s account identifier and sign-in credentials issued to the game to authenticate you and sync eligible progress. We do not request your Apple name or email address at sign-in.</li>
+    <li><b>Progress, rewards and inventory.</b> The game records levels, scores, XP, achievements, streaks, keys, stars, diamond balances, unlocked mascots, cosmetics, boosters and transactions that change your inventory. Some data is stored on the device. Depending on your account and features, data can also be synced or recorded by our servers to restore progress and verify rewards or purchases.</li>
+    <li><b>Online play.</b> We use your player tag, avatar, score, leaderboard entries, friend relationships and presence, invite or push-token information where applicable, and duel session, gameplay and result data. Your tag, avatar, score or rank may be visible to others. Friends can see your presence, and opponents receive the live game information needed to play against you. If you upload an avatar, we use the photo you select and crop.</li>
+    <li><b>Purchases and rewarded ads.</b> Apple or Google processes payment. We can receive the product, subscription status or expiry, receipt or purchase token, transaction identifier and associated player or account reference to validate purchases, prevent duplicate claims, deliver items and restore eligible purchases. We do not receive full payment card details. Rewarded ads can generate event and transaction identifiers so we can confirm and credit the reward.</li>
+    <li><b>Device, diagnostics and advertising.</b> The game and its providers can process IP address, device or install identifiers, operating system, app version, language, app events, diagnostics and ad interactions to operate and troubleshoot the game, measure usage and deliver and measure ads. Advertising identifiers and personalized ads depend on your choices, platform settings and applicable law.</li>
+    <li><b>Website and requests.</b> Our host receives ordinary request information, such as IP address and browser details. The site stores your language preference in browser storage and loads fonts from Google Fonts. If you submit a form, we use your reply email, request details and any player tag you provide to respond or verify your request. Please leave out passwords, authentication codes and full payment details.</li>
+  </ul>
+  <h2>3. Legal bases where applicable</h2>
+  <p>We use information necessary to provide the game and features you request, fulfill purchases and manage the account under our contract with you. Where appropriate, we rely on our legitimate interests in security, fraud prevention, diagnosing problems and responding to support requests, subject to your rights. We process data to meet legal obligations, including accounting and privacy requests. Where consent is required for advertising, analytics or device access, we rely on your consent. You can withdraw it through available privacy controls or by contacting us.</p>
+  <h2>4. Providers and recipients</h2>
+  <ul>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> provides Authentication, Cloud Save, Leaderboards, Friends, multiplayer services and game analytics as applicable. <a href="https://unity.com/legal/privacy-policy">Unity LevelPlay</a> and its mediated providers help deliver or measure ads subject to your choices.</li>
+    <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> supports backend features such as purchase and reward verification, inventory records and duel invites. <a href="https://policies.google.com/privacy">Google</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a> process store purchases and the sign-in or platform services you choose. Their own policies apply to their independent processing.</li>
+    <li><a href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the website and processes form requests. <a href="https://resend.com/legal/privacy-policy">Resend</a> delivers form messages to our support inbox. Our support email service stores correspondence.</li>
+  </ul>
+  <p>We may also disclose data where required by law or needed to respond to a security incident or protect legal rights. We do not sell personal data for money. Some advertising uses may qualify as sharing or targeted advertising under local law. You can manage applicable advertising preferences and contact us about your choices.</p>
+  <h2>5. Storage, retention and transfers</h2>
+  <p>We keep active account and game records while needed to provide your account and progress. We keep support and deletion requests for the time needed to resolve and document them. We limit retention of transaction, security and dispute records to the period needed to meet applicable legal obligations, resolve disputes or prevent repeat claims. Device-only progress stays on the device until you clear it or uninstall. Providers may have separate retention periods for their own services.</p>
+  <p>Our providers may process information in the United States or other countries. When data protection law requires safeguards for international transfers, we use applicable safeguards such as adequacy decisions or standard contractual clauses. Contact us for information about safeguards that apply to your data.</p>
+  <h2>6. Your choices and rights</h2>
+  <p>Depending on your location, you may ask to access, correct, obtain a copy of, restrict or delete your data, object to processing, withdraw consent or opt out of targeted advertising or certain disclosures. Contact us through <a href="/support">support</a> or use the <a href="/delete-account">account deletion form</a>. We may verify your request before acting. We respond within the applicable legal deadline and aim to reply within 30 days. You can also complain to your local data protection authority. We will not discriminate against you for exercising your rights.</p>
+  <h2>7. Children</h2>
+  <p>We do not knowingly collect personal information from children in circumstances that require parental consent without obtaining it. If you believe a child has provided such information, contact us so we can review and, where required, delete it.</p>
+  <h2>8. Changes</h2>
+  <p>We will update the date above when this policy changes and provide additional notice when required.</p>
+</article>
+
+<article id="p-terms" hidden lang="en">
+  <h1>Terms of Use</h1>
+  <p class="meta">Last updated: December 12, 2026</p>
+  <p class="lead">These terms govern Shape Mania, the Shape Mania website and related services. Shape Mania is published by Viktoriia Plashevska, trading as VICKAND. Contact <a href="mailto:support@vickand.com">support@vickand.com</a>.</p>
+  <h2>1. Playing Shape Mania</h2>
+  <p>We grant you a personal, non-exclusive, non-transferable license to install and use the game for personal entertainment on supported devices, subject to these terms and the rules of the store you use. If you cannot enter into these terms on your own, you need permission from a parent or legal guardian.</p>
+  <h2>2. Guest play, accounts and online features</h2>
+  <p>You can play supported modes as a guest. Linking an account enables eligible progress restoration and may be required for some online features, including friends, leaderboards or live duels. Progress stored only on a device can be lost when data is cleared or the device is replaced. Protect your sign-in and only use an account you are entitled to use.</p>
+  <p>Use player tags and avatars you have the right to use. By uploading an avatar, you allow us to store and show it to players where needed to provide the game. Do not impersonate others, post unlawful or abusive content, cheat, use bots to affect results, tamper with purchases, or disrupt matches or other players. We may remove offending content or results and restrict accounts for material or repeated violations.</p>
+  <h2>3. The Store and virtual items</h2>
+  <p>Shape Mania may offer stars, diamonds, keys, boosters, pins, outfits, frames, backgrounds and other virtual items. Some are earned through gameplay, including reward boxes and optional ads. Some items can be obtained by spending in-game currency, and selected products may be sold for real money through the app store. The offer in the game identifies what you receive and what it costs before you confirm. Virtual items are usable only in Shape Mania, have no cash redemption value and cannot be sold or transferred except where the game explicitly permits it or applicable law requires it.</p>
+  <p>Rewards and availability can depend on the mode, version, platform and region. Where a paid offer includes randomized virtual items, the applicable odds will be shown before purchase as required. If a purchase or reward does not arrive, contact support with your platform, player tag and store order reference if available.</p>
+  <h2>4. Payments, subscriptions and restoration</h2>
+  <p>Apple or Google processes purchases on the device. The store displays the price, currency, billing period and any applicable trial or renewal terms before you confirm. Ad-Free subscriptions, where offered, remove automatically shown ads while the entitlement is active. You may still choose to view a rewarded ad. A subscription renews unless you cancel it under your store’s rules. Uninstalling the game or deleting your game account does not cancel renewal.</p>
+  <p>Manage your plan with the Apple or Google account used for the purchase. Use Restore Purchases if available and the original store account to recover eligible subscriptions or non-consumable purchases, including legacy ad removal. Consumed or consumable items cannot be restored by the store as reusable purchases. Contact us for an undelivered purchase or incorrect balance.</p>
+  <p>Use <a href="https://support.apple.com/118223">Apple’s refund process</a> or <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund process</a> if that store billed you. Store procedures do not limit your mandatory consumer rights, including applicable rights to a remedy, withdrawal or refund.</p>
+  <h2>5. Intellectual property</h2>
+  <p>VICKAND or its licensors own the game, software, artwork, characters and sound. You may not redistribute or commercially exploit them without permission. Rights that applicable law gives you, including any applicable interoperability rights, remain available.</p>
+  <h2>6. Changes and availability</h2>
+  <p>We may issue updates to keep the game working, maintain fair play, fix errors or comply with the law. Online features may be interrupted or depend on platform services. If we materially change an ongoing paid service, we will provide any notice or remedy required by applicable law. These terms do not exclude warranties or liability that cannot lawfully be limited or take away your mandatory consumer protections.</p>
+  <h2>7. Leaving the game</h2>
+  <p>Stop playing at any time. To request deletion of your Shape Mania account and associated data, use the <a href="/delete-account">account deletion form</a>. You can separately cancel any store subscription without deleting your game account. Read the <a href="/privacy">Privacy Policy</a> for information about data we may need to retain.</p>
+</article>
+
+<article id="p-delete-account" hidden>
+  <h1 data-i18n="delete_title">Delete your Shape Mania account</h1>
+  <p class="lead" data-i18n="delete_lead">You can request deletion of your account and its associated data here, even if you no longer have the game.</p>
+  <section class="card">
+    <h2 data-i18n="delete_heading">Request account deletion</h2>
+    <p data-i18n="delete_details">Give us a reply address and, if you know it, the player tag shown in Profile (for example, Player#1234). We’ll contact you to verify ownership before we delete anything. Never send passwords or verification codes.</p>
+    <form class="request-form" name="shape-account-deletion" method="post" action="/api/requests">
+      <input type="hidden" name="form-name" value="shape-account-deletion">
+      <p hidden><label>Leave this blank <input name="trap" tabindex="-1" autocomplete="off"></label></p>
+      <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label><span data-i18n="delete_tag">Player tag, if known</span><input name="player-tag" type="text" maxlength="50"></label>
+      <label><span data-i18n="delete_platform">Where did you play?</span><select name="platform" required><option value="" data-i18n="delete_select">Choose a platform</option><option value="ios">iPhone / iPad</option><option value="android">Android</option><option value="both" data-i18n="delete_both">Both</option></select></label>
+      <label><span data-i18n="delete_note">Details, optional</span><textarea name="message" rows="3" maxlength="600"></textarea></label>
+      <button class="cta" type="submit" data-i18n="delete_send">Request deletion</button>
+      <div class="request-feedback" aria-live="polite">
+        <p data-result="sent" hidden data-i18n="delete_sent">Your deletion request was received. We’ll email you about verification and next steps.</p>
+        <p data-result="error" hidden data-i18n="form_error">Your request could not be sent. Please try again or email support@vickand.com.</p>
+      </div>
+    </form>
+    <p class="request-fallback"><a href="mailto:support@vickand.com?subject=Shape%20Mania%20account%20deletion">support@vickand.com</a></p>
+  </section>
+  <section class="card">
+    <h2 data-i18n="delete_scope_title">What happens after verification</h2>
+    <p data-i18n="delete_scope">We remove account-linked profile, cloud progress, social and leaderboard data, and inventory records under our control, subject to necessary legal, security and transaction retention. Deleted progress cannot be restored. An active Apple or Google Play subscription must be canceled separately. For progress stored only on a device, clear the app’s data or uninstall it.</p>
+    <div class="links"><a href="/privacy" data-i18n="su31">Privacy Policy</a><a href="/support" data-i18n="support">Support</a></div>
+  </section>
+</article>
+
+</div></div></main>
+
+<footer><div class="wrap">
+  <span data-i18n="rights">All rights reserved. VICKAND 2026.</span>
+  <div class="f-links">
+    <a href="#/faqs" data-i18n="faqs">FAQs</a>
+    <a href="#/support" data-i18n="support">Support</a>
+    <a href="#/privacy" data-i18n="policy">Policy</a>
+    <a href="#/terms" data-i18n="terms">Terms</a>
+    <a href="/support#contact" data-i18n="contact">Contact</a>
+  </div>
+  <p class="fine" data-i18n="fine">Free to play. Contains optional rewarded ads and in-app purchases.</p>
+</div></footer>
+<div class="float-dl" id="floatDl" role="complementary" aria-label="Download Shape Mania" data-i18n-aria="float_aria" inert>
+  <a class="store-badge" href="https://apps.apple.com/app/id6761739715" target="_blank" rel="noopener" aria-label="Download on the App Store"><img src="/assets/brand/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.vickand.shapemania" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="/assets/brand/badge-google-play.svg" alt="Get it on Google Play" width="120" height="40"></a>
+</div>
+<script src="/js/main.js" defer></script>
+<script src="/js/requests.js" defer></script>
+
+
+
+
+</body>
 </html>

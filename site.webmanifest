@@ -1,21 +1,13 @@
 {
   "name": "Shape Mania",
   "short_name": "Shape Mania",
-  "description": "Shape Mania by VICKAND — skill-based puzzle game.",
-  "start_url": "/index.html",
-  "display": "standalone",
-  "background_color": "#fff9f0",
-  "theme_color": "#ffd058",
+  "description": "Shape Mania by VICKAND: a fast arcade puzzle with online 1v1 duels.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#070F33",
+  "theme_color": "#070F33",
   "icons": [
-    {
-      "src": "/assests/vickand%20logo%20no%20bg.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    },
-    {
-      "src": "/assests/vickand%20logo%20no%20bg.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
+    {"src": "/assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
