@@ -55,7 +55,7 @@ export async function POST(request) {
     try {
       const result = await fetch('https://europe-west1-shapemania05.cloudfunctions.net/deletionProof', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({proof: form.get('account-proof')}), signal: AbortSignal.timeout(6000)
+        body: JSON.stringify({proof: form.get('account-proof'), confirm: form.get('confirm')}), signal: AbortSignal.timeout(6000)
       });
       if (!result.ok) return reply(request, result.status === 403 ? 403 : 503);
       verified = await result.json();
