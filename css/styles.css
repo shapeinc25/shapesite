@@ -356,9 +356,12 @@ h2{font-size:32px!important}h3{font-size:28px!important}h4{font-size:24px!import
 .request-form textarea{resize:vertical;min-height:84px}
 .request-form :is(input,textarea,select):focus-visible{outline:2px solid var(--cyan-200);outline-offset:2px}
 .request-form .cta{justify-self:start;justify-content:center;text-align:center;border:0;cursor:pointer;max-width:100%;height:auto;min-height:48px;margin-top:0;font-family:inherit}
-.request-form .cta:disabled{opacity:.65;cursor:progress}
+.request-form .cta:disabled{opacity:.5;cursor:not-allowed;filter:saturate(.6)}
+.request-form .field-count{margin-left:auto;font-variant-numeric:tabular-nums}
 .request-feedback:not(:has(p:not([hidden]))){display:none}
 .request-feedback [data-result=sent]{color:#a7f3b2}
 .request-feedback [data-result=error]{color:#ffb8ad}
+.request-form .field-hint{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:16px;color:var(--ice-100);opacity:.85}
+.request-form .field-hint.is-short{color:#ffb8ad}
 .request-fallback{margin-top:16px}
 #contact{scroll-margin-top:94px}
