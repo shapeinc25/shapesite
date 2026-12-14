@@ -61,7 +61,7 @@ export async function POST(request) {
     } catch { return reply(request, 503); }
   }
   if (!emailPattern.test(email) || email.length > 254) return reply(request, 400);
-  if (deletion ? !platforms.has(platform) || message.length > 600 || playerTag.length > 50 : !message || message.length > 2500) {
+  if (deletion ? !platforms.has(platform) || message.length > 600 || playerTag.length > 50 : message.length < 100 || message.length > 1000) {
     return reply(request, 400);
   }
   const key = process.env.RESEND_API_KEY;
