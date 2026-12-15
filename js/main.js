@@ -74,7 +74,7 @@ if (floatingBadges) {
     const route = location.hash.match(/^#\/(faqs|support|privacy|terms|delete-account)$/)?.[1];
     if (!route) return;
     const locale = document.documentElement.lang;
-    const localized = locale !== 'en' && !['privacy', 'terms'].includes(route);
+    const localized = locale !== 'en';
     location.replace((localized ? '/' + locale : '') + '/' + route);
   }
   window.addEventListener('hashchange', resolveLegacyLink);

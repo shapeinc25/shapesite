@@ -1,0 +1,43 @@
+# Privacy Policy
+Shape Mania uses a player ID even when you play as a guest. Your nickname and avatar can be public. Linking an account, choosing a photo, watching rewarded ads and sending feedback are optional. You can [request account deletion](delete) without reinstalling the game.
+
+## Who is responsible
+Viktoriia Plashevska, trading as VICKAND, is responsible for personal data processed to run Shape Mania on iOS, Android and this website. Contact [support@vickand.com](mail) or [shapeinc25@gmail.com](alt). Features and data use vary by version, region and platform.
+
+## Accounts, age and saved games
+We use a game ID, session credentials, language and settings to recognise your profile. Linking Apple or Google Play Games supplies a provider identifier and sign-in proof for authentication and recovery. The game does not request your Apple name or email at sign-in.
+We save your answer to the age question on the device. It tells us whether you are at least 16 so we can apply age-related settings. The game does not ask for your birth date. An answer below 16 or no answer selects restricted ad settings. An age check does not replace parental consent. A parent or guardian can contact us to review or remove a child's data. Where parental permission is required, we do not knowingly collect children’s personal information without it.
+Your device and our servers store progress, levels, achievements, scores, streaks, inventory and wallet changes. To verify rewards, we use round IDs, objectives, timing, correct sorts, mistakes, boosters and pickups. Pending results may be stored locally and retried after reconnecting.
+
+## What other players can see
+Your nickname, avatar, score and rank can appear in leaderboards and duels. If you choose a photo, the game processes the selected image and uploads the cropped avatar to public profile storage. Others may copy it. Use a game character if you prefer not to share a photo.
+Matchmaking uses difficulty, connection and session data. A duel shares the information needed for play, such as moves, scores and effects, with the opponent. Anyone with an active invite link may be able to join. Share it privately.
+Rivals keeps the latest results against up to 50 distinct recent opponents. Your result may also appear in their lists. The game uses level and recent play, including pace and mistakes, to adjust difficulty and computer-controlled opponents. A quick match can pair you with one of these opponents.
+
+## Payments and ads
+Apple and Google handle payment. We use the product, store receipt or token, order reference, player reference and subscription status or expiry to verify, deliver and restore eligible purchases and prevent duplicate claims. We do not receive full card details.
+Google AdMob and its ad partners may process IP address, approximate region, device and advertising identifiers, consent choices, diagnostic information, app activity and ad interactions to serve and measure ads and detect invalid traffic. Personalisation and tracking depend on age settings, local rules, permissions and your choices.
+For a rewarded ad, we may match the provider's signed confirmation, transaction ID, time and reward details to a game request before issuing a prize. A separate verification record helps prevent a second payout.
+Where available, open Ad privacy in Settings to change your choices. You can also manage tracking or advertising permissions on your device. Limited or non-personalised ads may still use data for delivery, security and measurement. Optional local reminders can be disabled in the game or device settings.
+
+## Support and website
+Feedback in Settings sends your message, category, platform, game version and any reply email you enter. We use a coded account reference and request ID to prevent abuse and duplicate delivery. Website forms collect your email, message and any platform or player details you supply. Never send passwords, sign-in codes or card details.
+Our website host processes connection and request information such as IP address, browser and visited page. A deletion link opened from the game can carry short-lived proof of account access. Do not share that link.
+
+## Who receives data
+[Unity](unity) provides player authentication, cloud saves, server logic, rankings and multiplayer connections. [Google Cloud and Firebase](firebase) help run matchmaking, the wallet, purchase and ad checks, support and deletion requests. These services may process IP addresses, installation IDs, device and app versions, usage events, error reports and performance data for operation, diagnostics and service measurement.
+[Google](google) provides advertising, consent and platform services. [Apple](apple) and Google handle the sign-in and store services you choose. [Vercel](vercel) hosts the website. [Resend](resend) delivers messages to our support mailbox. Providers acting on our behalf must protect data to an equivalent standard. Providers processing data independently describe their practices in their own policies.
+We may disclose necessary information to comply with law, respond to a security incident or protect legal rights. We do not sell personal data for money. Some advertising may count as sharing or targeted advertising under local law. You can exercise applicable opt-out rights through ad controls or by contacting us.
+
+## Legal grounds and international transfers
+Where required, we rely on our contract with you for game services and purchases, legal obligations for accounting and privacy requests, and legitimate interests in security, support, fraud prevention and reliability, balanced against your rights. We rely on consent where required for advertising, tracking, analytics or device access. You can withdraw consent without affecting earlier lawful processing.
+Providers may process data outside your country, including in the United States. Where required we use recognised transfer safeguards, such as adequacy decisions or standard contractual clauses. Contact us for details or a copy of applicable safeguards.
+
+## Retention and deletion
+We keep account and progress records while needed to provide your account. Local data may remain until cleared. Uninstalling alone does not delete server records. Signed ad confirmations are marked for automatic expiry after seven days. Cleanup can take longer. Related wallet entries follow the account and transaction rules.
+Choose Delete account in Settings or use the [account deletion page](delete). With a verified in-game request, including a verified handoff to the website, you have 30 days to cancel in the game. After the deadline, erasure can begin and cannot be undone. A standalone web request goes to support for ownership verification before deletion. In the website form, type DELETE to confirm your request.
+Erasure covers the game identity, cloud saves, public avatar, rankings, wallet, inventory, linked rival entries and associated feedback records. We may retain limited payment, security, dispute or support records for as long as needed for legal obligations, fraud prevention, handling requests or resolving claims. Stores and other independent providers may retain their own records. Deleting your account does not cancel subscriptions.
+
+## Your rights and updates
+Depending on your location, you can request access, a copy, correction, portability, restriction or deletion, object to processing or withdraw consent. Contact [support](support) or either email above. We may verify ownership and aim to reply within 30 days, subject to applicable deadlines. You can complain to your local privacy authority. Exercising your rights will not lead to discrimination.
+We update the date when we change this policy and provide additional notice or seek consent where required. See the [Terms of Use](terms) for the rules of play.

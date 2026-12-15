@@ -3,6 +3,7 @@ import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse, parseFragment, serialize } from 'parse5';
+import { renderLegal } from './legal.mjs';
 import { translations } from './translations.mjs';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -34,8 +35,14 @@ const pages = {
     uk: ['Видалення акаунта Shape Mania', translations.uk.delete_lead],
     ru: ['Удаление аккаунта Shape Mania', translations.ru.delete_lead]
   },
-  privacy: { en: ['Privacy Policy | Shape Mania', 'How Shape Mania handles your information on iPhone, Android and the website, and how to exercise your privacy rights.'] },
-  terms: { en: ['Terms of Use | Shape Mania', 'Terms for the Shape Mania game, the store, purchases and online play.'] },
+  privacy: {
+    ru: ['Политика конфиденциальности | Shape Mania', 'Какие данные использует Shape Mania и как управлять своими данными.'],
+    uk: ['Політика конфіденційності | Shape Mania', 'Які дані використовує Shape Mania та як керувати своїми даними.'],
+    en: ['Privacy Policy | Shape Mania', 'How Shape Mania handles your information on iPhone, Android and the website, and how to exercise your privacy rights.'] },
+  terms: {
+    ru: ['Условия использования | Shape Mania', 'Правила Shape Mania, дуэлей, покупок, подписок и наград.'],
+    uk: ['Умови використання | Shape Mania', 'Правила Shape Mania, дуелей, покупок, підписок і винагород.'],
+    en: ['Terms of Use | Shape Mania', 'Terms for the Shape Mania game, the store, purchases and online play.'] },
   'request-received': { en: ['Request received | Shape Mania', 'Your Shape Mania request was received.'] },
   '404': { en: ['Page not found | Shape Mania', 'This Shape Mania page could not be found.'] }
 };
@@ -276,7 +283,9 @@ for (const [route, localizedPages] of Object.entries(pages)) {
     const file = join(output, path === '/' ? 'index.html' : path.slice(1) + '.html');
     if (!messages[route]) urls.push(site + path);
     await mkdir(dirname(file), { recursive: true });
-    const markup = content.includes('class="request-form"') ? content : withoutForms(content);
+    const page = route === 'privacy' || route === 'terms'
+      ? content.replace(article, () => renderLegal(route, language)) : content;
+    const markup = page.includes('class="request-form"') ? page : withoutForms(page);
     await writeFile(file, render(markup, route, language));
   }
 }
