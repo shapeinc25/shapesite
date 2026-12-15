@@ -258,7 +258,7 @@
     <form class="request-form" name="shape-account-deletion" method="post" action="/api/requests">
       <input type="hidden" name="form-name" value="shape-account-deletion">
       <input type="hidden" name="account-proof" value="">
-      <p data-game-handoff hidden data-i18n="delete_game_handoff">You opened this page from the game. Confirm below to request deletion of that account.</p>
+      <p data-game-handoff hidden data-i18n="delete_game_handoff">Type DELETE to request deletion of the account you opened this page from. You can cancel for 30 days in the game.</p>
       <p hidden><label>Leave this blank <input name="trap" tabindex="-1" autocomplete="off"></label></p>
       <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
       <label><span data-i18n="delete_tag">Player tag, if known</span><input name="player-tag" type="text" maxlength="50"></label>
@@ -267,6 +267,9 @@
       <label><span data-i18n="delete_confirm">Type DELETE to confirm your request</span><input name="confirm" type="text" pattern="DELETE" maxlength="6" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" required></label>
       <button class="cta" type="submit" data-i18n="delete_send">Request deletion</button>
       <div class="request-feedback" aria-live="polite">
+        <p data-result="scheduled" hidden data-i18n="delete_scheduled">Deletion is scheduled for {date}. To cancel, open Settings → Account in the game on the same device and choose Keep my account.</p>
+        <p data-result="processing" hidden data-i18n="delete_processing">Deletion is already in progress. You don’t need to submit another request.</p>
+        <p data-result="expired" hidden data-i18n="delete_expired">This link is no longer valid. Reopen this page from the game to get a new link.</p>
         <p data-result="sent" hidden data-i18n="delete_sent">Your deletion request was received. We’ll email you about verification and next steps.</p>
         <p data-result="error" hidden data-i18n="form_error">Your request could not be sent. Please try again or email support@vickand.com.</p>
       </div>

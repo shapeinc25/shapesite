@@ -4,9 +4,13 @@ Production runs on Vercel at https://shapemania.vickand.com. The page markup, st
 
 Use Node.js 24 and run `npm ci`, then `npm run build` to create `dist/`. The builder renders English, Ukrainian and Russian landing, FAQ, support and account deletion pages. Privacy and terms are in English. Vercel serves the static output and the `/api/requests` handler.
 
-Set the project’s server-only `RESEND_API_KEY` to a sending key for the verified `vickand.com` domain. Both forms send to `support@vickand.com`, with the visitor's address as Reply-To. A successful response means the mail provider accepted the request. The visitor can also contact this mailbox directly.
+Set the project’s server-only `RESEND_API_KEY` to a sending key for the verified `vickand.com` domain. Support and unverified deletion requests go to `support@vickand.com`, with the visitor's address as Reply-To. A successful response means the mail provider accepted the request. The visitor can also contact this mailbox directly.
 
 ## Handling account deletion requests
+
+A game handoff is a short-lived signed proof in the URL fragment. After explicit DELETE confirmation the API uses Firebase directly. A successful response includes the original cancellation deadline. This path needs no email. The guest can cancel in the game's Account screen from the same session. Never send proofs to support or write them to logs.
+
+For requests without a game handoff:
 
 1. Review the request in the support mailbox. Confirm control of the account with the minimum evidence necessary. A player tag, a reply address or a platform name alone is not proof. For a linked account, use the linked provider or another verified account signal. If the person no longer has the game, work with them on a safe verification method. Never ask for passwords, sign-in codes or full receipts that contain financial details.
 2. Before removing Unity Authentication, locate the exact player ID in the correct Unity environment. Remove associated Cloud Save data, including public/private items and avatar files, leaderboard entries, and any player data held by friends, economy and multiplayer services. Check related duel and invite records and remove or de-identify the association where appropriate. Unity Authentication deletion alone does not erase the other services.

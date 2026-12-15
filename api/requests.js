@@ -10,9 +10,9 @@ const subjects = {
 };
 const responseHeaders = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
 
-function reply(request, status) {
+function reply(request, status, result = {}) {
   if (request.headers.get('accept')?.includes('application/json')) {
-    return Response.json({ ok: status === 200 }, { status, headers: responseHeaders });
+    return Response.json({ ok: status === 200, ...result }, { status, headers: responseHeaders });
   }
   if (status === 200) return new Response(null, { status: 303, headers: { ...responseHeaders, Location: '/request-received' } });
   return new Response(
@@ -42,32 +42,34 @@ export async function POST(request) {
   const playerTag = form.get('player-tag')?.trim() ?? '';
   const platform = form.get('platform');
   const deletion = kind === 'shape-account-deletion';
-  if (!emailPattern.test(email) || email.length > 254) return reply(request, 400);
+  // A handoff is already tied to the authenticated player. Record it directly
+  // and do not forward the account, proof or nonce to the mail provider.
   if (deletion && form.get('confirm') !== 'DELETE') return reply(request, 400);
+  if (deletion && form.get('account-proof')) {
+    if (form.getAll('account-proof').length !== 1) return reply(request, 400);
+    try {
+      const result = await fetch('https://europe-west1-shapemania05.cloudfunctions.net/deletionProof', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, redirect: 'error',
+        body: JSON.stringify({ proof: form.get('account-proof'), confirm: 'DELETE' }),
+        signal: AbortSignal.timeout(8000)
+      });
+      if (!result.ok) return reply(request, result.status === 403 ? 403 : 503);
+      const { state, dueMs } = await result.json();
+      if (state === 'processing') return reply(request, 200, { state });
+      if (state !== 'scheduled' || !Number.isSafeInteger(dueMs) || dueMs <= 0) return reply(request, 503);
+      return reply(request, 200, { state, dueMs });
+    } catch { return reply(request, 503); }
+  }
+  if (!emailPattern.test(email) || email.length > 254) return reply(request, 400);
   if (deletion ? !platforms.has(platform) || message.length > 600 || playerTag.length > 50 : !message || message.length > 2500) {
     return reply(request, 400);
   }
-
   const key = process.env.RESEND_API_KEY;
   if (!key) return reply(request, 503);
-  let verified;
-  if (deletion && form.get('account-proof')) {
-    try {
-      const result = await fetch('https://europe-west1-shapemania05.cloudfunctions.net/deletionProof', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({proof: form.get('account-proof'), confirm: form.get('confirm')}), signal: AbortSignal.timeout(6000)
-      });
-      if (!result.ok) return reply(request, result.status === 403 ? 403 : 503);
-      verified = await result.json();
-      if (!/^[A-Za-z0-9]{20,40}$/.test(verified.owner) || !/^[a-f0-9]{32}$/.test(verified.nonce))
-        return reply(request, 503);
-    } catch { return reply(request, 503); }
-  }
   const lines = [
     subjects[kind],
     'Reply email: ' + email,
-    ...(verified ? ['Current game session verified for Unity ID: ' + verified.owner,
-      'The reply address is for contact only.'] : deletion ? ['Platform: ' + platform, 'Player tag: ' + (playerTag || 'not supplied'), '',
+    ...(deletion ? ['Platform: ' + platform, 'Player tag: ' + (playerTag || 'not supplied'), '',
       'Verify ownership before making any change. This request is not proof of ownership.'] : []),
     '',
     message || 'No details supplied.'
@@ -87,7 +89,7 @@ export async function POST(request) {
       headers: {
         Authorization: 'Bearer ' + key,
         'Content-Type': 'application/json',
-        'Idempotency-Key': verified ? 'shape-mania/deletion/' + verified.nonce : 'shape-mania/' + (uuidPattern.test(id) ? id + '/' : '') + fingerprint
+        'Idempotency-Key': 'shape-mania/' + (uuidPattern.test(id) ? id + '/' : '') + fingerprint
       },
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(10000)

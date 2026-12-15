@@ -362,3 +362,6 @@ h2{font-size:32px!important}h3{font-size:28px!important}h4{font-size:24px!import
 .request-feedback [data-result=error]{color:#ffb8ad}
 .request-fallback{margin-top:16px}
 #contact{scroll-margin-top:94px}
+.request-form [hidden],#p-delete-account [hidden]{display:none!important}
+.request-feedback [data-result=scheduled],.request-feedback [data-result=processing]{color:#a7f3b2}
+.request-feedback [data-result=expired]{color:#ffb8ad}
