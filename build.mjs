@@ -270,7 +270,7 @@ if (!shell.includes('<body class="is-page"') || shell.includes('<main id="main"'
 }
 
 const withoutForms = (html) => html.replace(/<script src="\/static\/requests\.[a-f0-9]+\.js" defer><\/script>/, '');
-await Promise.all(['assets', 'app-ads.txt', 'og-image.jpg', 'robots.txt', 'site.webmanifest']
+await Promise.all(['assets', 'app-ads.txt', 'og-image.jpg', 'favicon.ico', 'robots.txt', 'site.webmanifest']
   .map((file) => cp(join(root, file), join(output, file), { recursive: true })));
 const urls = [];
 for (const [route, localizedPages] of Object.entries(pages)) {
