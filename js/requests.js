@@ -42,7 +42,7 @@ document.querySelectorAll('.request-form').forEach((form) => {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (busy || !isReady()) return;
+    if (button.disabled || busy || (minField && !isReady())) return;
     busy = true;
     button.disabled = true;
     form.setAttribute('aria-busy', 'true');
