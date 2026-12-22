@@ -26,16 +26,22 @@ document.querySelectorAll('.request-form').forEach((form) => {
   const counter = form.querySelector('[data-count]');
   const hint = counter?.closest('.field-hint');
   let requestId, completed = false, busy = false;
-  const isReady = () => form.checkValidity() && (!minField || minField.value.trim().length >= minLength);
+  const emailField = form.querySelector('input[name="email"]');
+  const emailPattern = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
+  const isReady = () => form.checkValidity() && emailPattern.test(emailField.value.trim()) && (!minField || minField.value.trim().length >= minLength);
   function refresh() {
     if (!minField) return;
     const length = minField.value.trim().length;
     counter.textContent = length;
     hint.classList.toggle('is-short', length > 0 && length < minLength);
+    const emailValue = emailField.value.trim();
+    const emailHint = form.querySelector('[data-email-hint]');
+    if (emailHint) emailHint.hidden = !emailValue || emailPattern.test(emailValue);
     button.disabled = busy || completed || !isReady();
   }
   if (minField) {
     form.addEventListener('input', refresh);
+    form.addEventListener('change', refresh);
     form.addEventListener('reset', () => setTimeout(refresh));
     refresh();
   }

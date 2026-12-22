@@ -166,7 +166,7 @@
     <form class="request-form" name="shape-support" method="post" action="/api/requests">
       <input type="hidden" name="form-name" value="shape-support">
       <p hidden><label>Leave this blank <input name="trap" tabindex="-1" autocomplete="off"></label></p>
-      <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label><span data-i18n="form_email">Your email</span><input name="email" type="email" autocomplete="email" maxlength="254" required><span class="field-hint is-short" data-email-hint hidden data-i18n="form_email_bad">Enter a valid email, like name@example.com</span></label>
       <label><span data-i18n="form_message">How can we help?</span><textarea name="message" rows="5" maxlength="1000" data-min="100" aria-describedby="support-min" required></textarea><span class="field-hint" id="support-min"><span data-i18n="form_min">Minimum 100 characters</span><span class="field-count"><span data-count>0</span>/1000</span></span></label>
       <button class="cta" type="submit" data-i18n="form_send">Send to support</button>
       <div class="request-feedback" aria-live="polite">
