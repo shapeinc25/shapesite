@@ -21,12 +21,29 @@ document.querySelectorAll('.request-form').forEach((form) => {
   const button = form.querySelector('button[type="submit"]');
   const sent = form.querySelector('[data-result="sent"]');
   const error = form.querySelector('[data-result="error"]');
-
-  let requestId, completed = false;
+  const minField = form.querySelector('textarea[data-min]');
+  const minLength = minField ? Number(minField.dataset.min) : 0;
+  const counter = form.querySelector('[data-count]');
+  const hint = counter?.closest('.field-hint');
+  let requestId, completed = false, busy = false;
+  const isReady = () => form.checkValidity() && (!minField || minField.value.trim().length >= minLength);
+  function refresh() {
+    if (!minField) return;
+    const length = minField.value.trim().length;
+    counter.textContent = length;
+    hint.classList.toggle('is-short', length > 0 && length < minLength);
+    button.disabled = busy || completed || !isReady();
+  }
+  if (minField) {
+    form.addEventListener('input', refresh);
+    form.addEventListener('reset', () => setTimeout(refresh));
+    refresh();
+  }
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (button.disabled) return;
+    if (button.disabled || busy || (minField && !isReady())) return;
+    busy = true;
     button.disabled = true;
     form.setAttribute('aria-busy', 'true');
     sent.hidden = true;
@@ -68,7 +85,9 @@ document.querySelectorAll('.request-form').forEach((form) => {
     } catch {
       error.hidden = false;
     } finally {
-      button.disabled = completed;
+      busy = false;
+      if (minField) refresh();
+      else button.disabled = completed;
       form.removeAttribute('aria-busy');
     }
   });
